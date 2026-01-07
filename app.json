@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "genesis_Macro",
+    "slug": "genesis-macro",
+    "version": "1.0.0",
+    "scheme": "genesis-macro",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#030005",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#030005"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ngx.genesismacro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#030005"
+      },
+      "package": "com.ngx.genesismacro",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow genesis_Macro to access your camera to log meals"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow genesis_Macro to access your photos"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow genesis_Macro to access your microphone for voice coaching"
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
